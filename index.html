@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ระบบลงทะเบียนนักศึกษา</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>ระบบลงทะเบียนนักศึกษา</h1>
+        
+        <form id="studentForm">
+            <div class="form-group">
+                <label for="studentID">รหัสนักศึกษา:</label>
+                <input type="text" id="studentID" name="studentID" required>
+            </div>
+
+            <div class="form-group">
+                <label for="fullname">ชื่อ-นามสกุล:</label>
+                <input type="text" id="fullname" name="fullname" required>
+            </div>
+
+            <div class="form-group">
+                <label for="email">อีเมล:</label>
+                <input type="email" id="email" name="email" required>
+            </div>
+
+            <div class="form-group">
+                <label for="department">สาขาวิชา:</label>
+                <select id="department" name="department" required>
+                    <option value="">-- เลือกสาขา --</option>
+                    <option value="computer">คอมพิวเตอร์</option>
+                    <option value="business">บริหารธุรกิจ</option>
+                    <option value="accounting">การบัญชี</option>
+                    <option value="engine">ช่างยนต์</option>
+                    <option value="electric Power">ไฟฟ้ากำลัง</option>
+                </select>
+            </div>
+
+            <button type="submit" class="btn-submit">ลงทะเบียน</button>
+        </form>
+
+        <div id="result"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
